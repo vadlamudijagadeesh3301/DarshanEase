@@ -32,7 +32,7 @@ DarshanEase/
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 ### 🌟 Devotee Features
 - **Interactive Landing Page**: A premium landing page displaying highlighted pilgrimage destinations, secure donation prompts, and statistics.
@@ -41,7 +41,7 @@ DarshanEase/
 - **Electronic Ticket & QR Code**: Generate digital tickets featuring custom scanable QR verification codes, printable formatting, and PDF downloads.
 - **Temple Donations**: Support temple charities using a dedicated donation module with temple selectors, prefilled donor credentials, and receipt logging.
 
-### 🛡️ Administration Features
+###  Administration Features
 - **Temple Management**: Full CRUD operations to add, edit, and delete temple entities with automatic image URL optimization.
 - **Image URL Normalizer**: Auto-normalizes pasted Google Image search results and Google Drive sharing links into direct rendering links.
 - **Real-Time Slot Manager**: Create, list, and delete custom darshan slots per temple specifying date, time window, pricing, and seating capacity.
@@ -49,7 +49,7 @@ DarshanEase/
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 ### Frontend
 - **Framework**: React 19 (Vite)
@@ -68,7 +68,7 @@ DarshanEase/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (v16+ recommended)
@@ -104,11 +104,12 @@ DarshanEase/
 
 ---
 
-## 👨‍💻 Admin Credentials
+##  Admin Credentials
 To access administrative panels (adding temples, slots, bookings), register a user and update their `role` field directly in the MongoDB `users` collection to `"admin"`.
 
 ---
 
-## 👥 Development Team
-- **Team Leader**: Vadlamudi Jagadeesh
-- **Team Member**: M S Vamsi Krishna
+##  Development Team
+-Vadlamudi Jagadeesh
+-M S Vamsi Krishna
+

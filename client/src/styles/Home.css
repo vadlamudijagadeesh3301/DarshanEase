@@ -1,0 +1,54 @@
+/* Premium Landing Page Custom Styling */
+
+.hover-scale {
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+  box-shadow: 0 1rem 3rem rgba(0,0,0,0.175) !important;
+}
+
+.hover-translate-y {
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.hover-translate-y:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 1rem 3rem rgba(0,0,0,0.15) !important;
+}
+
+.transition {
+  transition: all 0.3s ease-in-out;
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 1rem 3rem rgba(0,0,0,0.125) !important;
+}
+
+.text-shadow {
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.max-w-600 {
+  max-width: 600px;
+}
+
+/* Multi-line ellipsis clamp */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;  
+  overflow: hidden;
+}
+
+/* Custom negative margin utility for modern overlaps */
+.mt-n5 {
+  margin-top: -3rem !important;
+}
+
+@media (max-width: 768px) {
+  .mt-n5 {
+    margin-top: 0 !important;
+  }
+}
